@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Lesson28</title>
+    </head>
+    <body>
+        <p>Multiply every element in the array with 10</p>
+        <p id="result"></p>
+        <script>
+          var numbers=[12,23,34,45,54];
+          function Multiply(num){
+            return num*10;
+          }
+          var newarray=numbers.map(Multiply);
+          document.getElementById("result").innerHTML=newarray;
+        </script>
+    </body>
+</html>
